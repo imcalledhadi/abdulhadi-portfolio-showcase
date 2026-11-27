@@ -1,4 +1,4 @@
-# Muhammad Abdul Hadi — Engineering Portfolio Platform (Showcase) 🌐
+# Muhammad Abdul Hadi - Engineering Portfolio Platform (Showcase) 🌐
 
 > **Live Site:** **[abdulhadi-portfolio.web.app](https://abdulhadi-portfolio.web.app/)**  
 > **Note:** This is a **showcase-only repository**. The source code (`abdulhadi-portfolio-website`) is kept private.
@@ -23,4 +23,4 @@ A responsive, dark-themed **Progressive Web App (PWA)** engineering portfolio bu
 ## 🔗 Links
 
 - **Live Portfolio:** [https://abdulhadi-portfolio.web.app/](https://abdulhadi-portfolio.web.app/)
-- **Author:** **Muhammad Abdul Hadi** — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Author:** **Muhammad Abdul Hadi** - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
