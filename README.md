@@ -23,4 +23,4 @@ A responsive, dark-themed **Progressive Web App (PWA)** engineering portfolio bu
 ## 🔗 Links
 
 - **Live Portfolio:** [https://abdulhadi-portfolio.web.app/](https://abdulhadi-portfolio.web.app/)
-- **Author:** **Muhammad Abdul Hadi** - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Author:** **Muhammad Abdul Hadi** - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
